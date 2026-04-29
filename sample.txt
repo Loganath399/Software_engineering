@@ -2,3 +2,5 @@ ddnvv
 
 testing 1
 apple is  fruit
+
+pull the file to local
